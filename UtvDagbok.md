@@ -22,6 +22,17 @@ Lärt mig stasis
 ## Vad ska jag göra nästa gång?
 Göra klar HTML
 
+# 2018-05-04
+
+Vecka 18
+
+## Vad har jag gjort idag?
+gjort headers o grund css
+## Vad har jag lärt mig/vad var svårt?
+att få header storlek
+## Vad ska jag göra nästa gång?
+göra perfekt header storlek och hela upplägget så att jag ba klämmer in substans sen
+
 # 2018-0x-xx
 
 Vecka xx
