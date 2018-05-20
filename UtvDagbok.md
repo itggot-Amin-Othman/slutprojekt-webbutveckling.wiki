@@ -44,6 +44,17 @@ Hur storlekarna fungerar
 ## Vad ska jag göra nästa gång?
 kanske lägga in exempel på stasis sidan samt göra hamburgar menyn
 
+# 2018-05-20
+
+Vecka 20
+
+## Vad har jag gjort idag?
+Jag har gjort hamgurgar menyn, start, stasis och adaptiv sidorna.
+## Vad har jag lärt mig/vad var svårt?
+Hur man använder js och det var självklart också det som var svårt och tog en jävla massa tid.
+## Vad ska jag göra nästa gång?
+Om det är på lektion ska jag göra sprites sidan annars tar jag nästa sida på tur bara.
+
 # 2018-0x-xx
 
 Vecka xx
