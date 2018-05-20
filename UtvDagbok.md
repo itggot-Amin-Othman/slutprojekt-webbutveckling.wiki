@@ -33,6 +33,17 @@ att få header storlek
 ## Vad ska jag göra nästa gång?
 göra perfekt header storlek och hela upplägget så att jag ba klämmer in substans sen
 
+# 2018-05-18
+
+Vecka 20
+
+## Vad har jag gjort idag?
+Headern fungerar perfekt samt stasis sidan
+## Vad har jag lärt mig/vad var svårt?
+Hur storlekarna fungerar
+## Vad ska jag göra nästa gång?
+kanske lägga in exempel på stasis sidan samt göra hamburgar menyn
+
 # 2018-0x-xx
 
 Vecka xx
@@ -42,4 +53,3 @@ Vecka xx
 ## Vad har jag lärt mig/vad var svårt?
 
 ## Vad ska jag göra nästa gång?
-
