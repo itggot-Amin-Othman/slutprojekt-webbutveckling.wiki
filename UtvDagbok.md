@@ -55,6 +55,17 @@ Hur man använder js och det var självklart också det som var svårt och tog e
 ## Vad ska jag göra nästa gång?
 Om det är på lektion ska jag göra sprites sidan annars tar jag nästa sida på tur bara.
 
+# 2018-05-2
+
+Vecka 20
+
+## Vad har jag gjort idag?
+Jag la till Grids samt gjorde klart de tidigare sidorna.
+## Vad har jag lärt mig/vad var svårt?
+Not much, det svåraste är att hitta tid och motivation.
+## Vad ska jag göra nästa gång?
+Java script sidan... dun dun duuuuuuuun
+
 # 2018-0x-xx
 
 Vecka xx
