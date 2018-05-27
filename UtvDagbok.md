@@ -66,12 +66,13 @@ Not much, det svåraste är att hitta tid och motivation.
 ## Vad ska jag göra nästa gång?
 Java script sidan... dun dun duuuuuuuun
 
-# 2018-0x-xx
+# 2018-05-25
 
-Vecka xx
+Vecka 21
 
 ## Vad har jag gjort idag?
-
+Gjort klart alla sidorna.
 ## Vad har jag lärt mig/vad var svårt?
-
+Bildhanteringen är jobbig men det gick.
 ## Vad ska jag göra nästa gång?
+Spela in och skicka in skiten för att lektionen är slut.
